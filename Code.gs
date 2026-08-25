@@ -1,4 +1,4 @@
-const SHEET_ID = "WEDDING_GUEST_LIST";
+const SHEET_ID = "1es7PorZHtDHGO6-f78-RJYs5X8DEChvMKA6930RvRC4";
 const ADMIN_KEY = "060897rR.";
 
 function setup() {
